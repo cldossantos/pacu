@@ -351,7 +351,7 @@ pa_yield <- function(input,
     if(pb)
       utils::setTxtProgressBar(progress.bar, utils::getTxtProgressBar(progress.bar) + 1)
     
-    if (units(yield)[[1]] == 'bushel') {
+    if (units(yield)[[1]] %in% c('bushel', 'bu')) {
       data.units[1] <- 'bushel/acre'
       attributes(yield) <- NULL
     }

@@ -155,7 +155,7 @@ pa_check_yield <- function(input,
         ans2[i, 'extreme'] <- length(extreme.values)
       }
 
-      ans$units <- gsub('bushel/acre', 'bu/ac', ans$units)
+      ans$units <- gsub('(bushel|bu)/acre', 'bu/ac', ans$units)
     }
     
     res[[2]] <- list(ans, ans2)
@@ -239,7 +239,7 @@ pa_check_yield <- function(input,
                                           variable.data > mean(variable.data, na.rm = TRUE) + pq]
         ans2[i, 'extreme'] <- length(extreme.values)
       }
-      ans$units <- gsub('bushel/acre', 'bu/ac', ans$units)
+      ans$units <- gsub('(bushel|bu)/acre', 'bu/ac', ans$units)
     }
 
     res[[3]] <- list(ans, ans2, NA)
